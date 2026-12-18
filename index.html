@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Calculator</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 320px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    .calculator {
+      padding: 15px;
+      background: #333;
+      border-radius: 10px;
+    }
+
+    #display {
+      box-sizing: border-box;
+      width: 100%;
+      height: 55px;
+      margin-bottom: 10px;
+      padding: 10px;
+      text-align: right;
+      font-size: 24px;
+      background: white;
+      border: none;
+      border-radius: 5px;
+    }
+
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+    }
+
+    button {
+      height: 50px;
+      font-size: 18px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #ddd;
+    }
+
+    .operator {
+      background: #f0a23b;
+      color: white;
+    }
+
+    .clear {
+      background: #d9534f;
+      color: white;
+    }
+
+    .equals {
+      background: #4caf50;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Simple Calculator</h1>
+
+  <div class="calculator">
+    <input type="text" id="display" value="0" readonly>
+
+    <div class="buttons">
+      <button class="clear" onclick="clearCalculator()">C</button>
+      <button onclick="deleteLastDigit()">⌫</button>
+      <button onclick="enterDecimal()">.</button>
+      <button class="operator" onclick="chooseOperator('/')">÷</button>
+
+      <button onclick="enterNumber('7')">7</button>
+      <button onclick="enterNumber('8')">8</button>
+      <button onclick="enterNumber('9')">9</button>
+      <button class="operator" onclick="chooseOperator('*')">×</button>
+
+      <button onclick="enterNumber('4')">4</button>
+      <button onclick="enterNumber('5')">5</button>
+      <button onclick="enterNumber('6')">6</button>
+      <button class="operator" onclick="chooseOperator('-')">−</button>
+
+      <button onclick="enterNumber('1')">1</button>
+      <button onclick="enterNumber('2')">2</button>
+      <button onclick="enterNumber('3')">3</button>
+      <button class="operator" onclick="chooseOperator('+')">+</button>
+
+      <button onclick="enterNumber('0')">0</button>
+      <button class="equals" style="grid-column: span 3" onclick="calculate()">=</button>
+    </div>
+  </div>
+
+  <script src="calculator.js"></script>
+</body>
+</html>
