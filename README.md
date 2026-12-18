@@ -29,7 +29,11 @@ Publish the website in Localhost.
 
 PROGRAM :
 
+[index.html](index.html) provides the calculator interface and styling. [calculator.js](calculator.js) implements addition, subtraction, multiplication, division, decimals, clear, delete, and keyboard input.
+
 OUTPUT:
+
+![Standard calculator output](output.png)
 
 RESULT:
 The program for designing a standard calculator using HTML, CSS, and JavaScript is executed successfully.
